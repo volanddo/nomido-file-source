@@ -1,0 +1,17 @@
+# Compose override for Nomidocloud Home shared storage (posix driver, F-10 unified layout).
+# Usage: docker compose -f docker-compose.yml -f docker-compose.home-storage.yml up -d
+# Templates per C-3/C-4: personal spaces at homes/<user_uuid> (OpaqueId = Home user UUID),
+# shared workspaces at shared/workspaces/<space_id> on the default location.
+
+services:
+  nomido-file:
+    volumes:
+      - "${NOMIDO_STORAGE_HOST_PATH:?NOMIDO_STORAGE_HOST_PATH required}:/storage/${NOMIDO_STORAGE_LOCATION_ID:?NOMIDO_STORAGE_LOCATION_ID required}"
+    environment:
+      STORAGE_USERS_DRIVER: "posix"
+      STORAGE_USERS_POSIX_ROOT: "/storage/${NOMIDO_STORAGE_LOCATION_ID:?NOMIDO_STORAGE_LOCATION_ID required}"
+      STORAGE_USERS_POSIX_PERSONAL_SPACE_PATH_TEMPLATE: "homes/{{.User.Id.OpaqueId}}"
+      STORAGE_USERS_POSIX_GENERAL_SPACE_PATH_TEMPLATE: "shared/workspaces/{{.SpaceId}}"
+      STORAGE_USERS_POSIX_WATCH_FS: "true"
+      STORAGE_USERS_POSIX_WATCH_TYPE: "inotifywait"
+      STORAGE_USERS_POSIX_SCAN_FS: "true"
