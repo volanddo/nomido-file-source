@@ -101,12 +101,13 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `server/services/graph/pkg/service/v0/users_test.go` | Add `TestGraphCreateUserPreservesAdminSuppliedID` unit tests for explicit UUID provisioning permissions and validation | 12.home.1 |
 | `server/services/idp/pkg/config/defaults/defaultconfig.go` | Clear `IdentifierDefaultLogoTargetURI`; rebrand OIDC client display names while preserving client IDs and `oc://` redirect URIs | 5.rename.1 |
 | `server/services/idp/public/index.html` | Update page title to `Sign in - Nomidocloud File` | 5.rename.1 |
+| `server/services/idp/public/static/favicon.ico` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 32.brand.1 |
 | `server/services/idp/src/components/ResponsiveScreen.jsx` | Update logo alt text and footer slogan to `Nomidocloud File` | 5.rename.1 |
-| `server/services/idp/src/images/favicon.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/idp/src/images/icon-lilac.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/idp/src/images/lico-icon.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/notifications/pkg/email/templates/html/img/opencloud-logo-dark.png` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/notifications/pkg/email/templates/html/img/opencloud-logo.png` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
+| `server/services/idp/src/images/favicon.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/idp/src/images/icon-lilac.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/idp/src/images/lico-icon.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/notifications/pkg/email/templates/html/img/opencloud-logo-dark.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/notifications/pkg/email/templates/html/img/opencloud-logo.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
 | `server/services/notifications/pkg/email/templates/html/layout.html.tmpl` | Rebrand logo alt text and email footer to `Nomidocloud File` and remove `opencloud.eu` link | 5.rename.1 |
 | `server/services/notifications/pkg/email/templates/text/email.text.tmpl` | Rebrand plain-text email footer to `Nomidocloud File` and remove `opencloud.eu` URL | 5.rename.1 |
 | `server/services/notifications/pkg/service/service_test.go` | Update expected plain-text email footer in notification service unit tests | 5.rename.1 |
@@ -131,19 +132,19 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `server/services/storage-users/pkg/revaconfig/config.go` | Switch `storageprovider` and `dataprovider` driver to `homeposix` (`homefs.DriverName`) when Home multi-location storage is enabled | 12.home.1 |
 | `server/services/storage-users/pkg/revaconfig/drivers.go` | Add `HomePosix` revaconfig builder setting `personalspacepath_template`, `generalspacepath_template` (C-3 unified `homes/<user_uuid>/` and `shared/workspaces/<space_id>/` layout) and `home_internal_url` | 12.home.1, 19.storage.1 |
 | `server/services/storage-users/pkg/revaconfig/drivers_test.go` | Add `TestHomePosixTemplates` asserting the C-3 `homes/{{.User.Id.OpaqueId}}` and `shared/workspaces/{{.SpaceId}}` templates and the `homeposix` storageprovider/dataprovider wiring | 19.storage.1 |
-| `server/services/web/assets/themes/opencloud/assets/favicon.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/web/assets/themes/opencloud/assets/logo-lilac-mobile.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/web/assets/themes/opencloud/assets/logo-lilac.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/web/assets/themes/opencloud/assets/logo-petrol-mobile.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `server/services/web/assets/themes/opencloud/assets/logo-petrol.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
+| `server/services/web/assets/themes/opencloud/assets/favicon.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/web/assets/themes/opencloud/assets/logo-lilac-mobile.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/web/assets/themes/opencloud/assets/logo-lilac.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/web/assets/themes/opencloud/assets/logo-petrol-mobile.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `server/services/web/assets/themes/opencloud/assets/logo-petrol.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
 | `server/services/web/assets/themes/opencloud/theme.json` | Set `common.name` and `common.slogan` to `Nomidocloud File` | 5.rename.1 |
 | `server/services/web/pkg/assets/server.go` | Serve `.build-id` with `Cache-Control: no-store` and hashed `/assets/` with `Cache-Control: public, max-age=31536000, immutable` | 13.web.1 |
 | `server/services/web/pkg/assets/server_test.go` | Add `TestAssetsCacheHeaders` verifying cache headers for `/assets/`, `index.html`, `oidc-*.html`, and `.build-id` | 13.web.1 |
 | `server/services/web/pkg/config/defaults/defaultconfig.go` | Default `DisableFeedbackLink` and `DisableSponsorLink` to `true` | 5.rename.1 |
 | `server/services/webdav/pkg/service/v0/search.go` | Emit `oc:nomido-match-count` and `oc:nomido-match-kind` REPORT properties when `NomidoMatchKind` is set | 23.search.1 |
 | `server/services/webfinger/pkg/config/defaults/defaultconfig.go` | Set default WebFinger English title to `Nomidocloud File` | 5.rename.1 |
-| `web/packages/design-system/src/assets/images/icon-lilac.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `web/packages/design-system/src/assets/images/icon-petrol.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
+| `web/packages/design-system/src/assets/images/icon-lilac.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `web/packages/design-system/src/assets/images/icon-petrol.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
 | `web/packages/web-app-admin-settings/src/components/General/InfoSection.vue` | Update admin info logo alt text to `Nomidocloud File logo` | 5.rename.1 |
 | `web/packages/web-app-files/src/components/CreateOrUploadMenu.vue` | Disable file/folder creation and upload actions when entitlement write-lock is active | 6.hub.1 |
 | `web/packages/web-app-files/src/components/Search/List.vue` | Mount `NomidocloudSearchMatchInfo` inside `#additionalResourceContent` for search result rows | 25.web.1 |
@@ -164,8 +165,8 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `web/packages/web-client/src/webdav/constants/dav.ts` | Add `nomidoMatchCount` and `nomidoMatchKind` WebDAV `DavProperty` constants | 25.web.1 |
 | `web/packages/web-client/src/webdav/index.ts` | Re-export `DAV_CLIENT_OUTDATED_EVENT` for `web-pkg` | 13.web.1 |
 | `web/packages/web-client/src/webdav/search.ts` | Map `oc:nomido-match-count` and `oc:nomido-match-kind` onto `SearchResource` via `toNomidoMatch` | 25.web.1 |
-| `web/packages/web-container/img/favicon.svg` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
-| `web/packages/web-container/img/opencloud-icon.png` | Replace OpenCloud artwork with Nomidocloud File artwork | 28.brand.1 |
+| `web/packages/web-container/img/favicon.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
+| `web/packages/web-container/img/opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 28.brand.1, 32.brand.1 |
 | `web/packages/web-container/manifest.json` | Set PWA `name` and `short_name` to `Nomidocloud File` | 5.rename.1 |
 | `web/packages/web-pkg/src/components/Search/ResourcePreview.vue` | Mount `NomidocloudSearchMatchInfo` under `SearchHighlights` in search preview rows | 25.web.1 |
 | `web/packages/web-pkg/src/components/Search/index.ts` | Export `NomidocloudSearchMatchInfo` from Search components barrel | 25.web.1 |
@@ -214,7 +215,25 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `ios/OpenCloud/FileProvider Integration/FileProviderInterfaceManager.swift` | Use replicated `NSFileProviderDomain(identifier:displayName:)` initializer and add working-set signaling helpers | 8.ios.1 |
 | `ios/OpenCloud/Licensing/Offers/LicenseOfferView.swift` | Replace hardcoded `opencloud.eu` VPP link with `VendorServices.shared.documentationURL` | 5.rename.1 |
 | `ios/OpenCloud/OpenCloud.entitlements` | Preserve `group.eu.opencloud.ios` app-group and keychain-access-group across bundle ID change | 5.rename.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-1024x1024.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-120x120.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-152x152.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-167x167.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-180x180.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-20x20.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-29x29.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-40x40.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-58x58.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-60x60.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-76x76.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-80x80.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Assets.xcassets/AppIcon.appiconset/branding-icon-87x87.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
 | `ios/OpenCloud/Resources/Info.plist` | Use `$(APP_PRODUCT_NAME)` for `CFBundleDisplayName`, preserve `group.eu.opencloud.ios` identifiers and `opencloud`/`oc` schemes, and register `nomidocloud-file` URL scheme | 5.rename.1, 6.hub.1 |
+| `ios/OpenCloud/Resources/Theming/eu.opencloud.ios/branding-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Theming/eu.opencloud.ios/branding-logo.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Theming/eu.opencloud.ios/branding-sidebar-link-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Theming/eu.opencloud.ios/branding-splashscreen-logo-transparent-UNUSED.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `ios/OpenCloud/Resources/Theming/eu.opencloud.ios/branding-splashscreen-logo.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
 | `ios/OpenCloud/SceneDelegate.swift` | Route `nomidocloud-file://hub-callback` URLs in scene openURLContexts | 6.hub.1 |
 | `ios/OpenCloud/Tasks/ScheduledTaskManager.swift` | Signal File Provider working set for all domains during `handleBackgroundRefresh(task:)` | 8.ios.1 |
 | `ios/OpenCloudAppFramework/Branding/Branding.m` | Set fallback `appDisplayName` to `Nomidocloud File` | 5.rename.1 |
@@ -224,6 +243,7 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `ios/OpenCloudAppShared/Tools/VendorServices.swift` | Clear `appStoreLink` and set `recommendToFriendEnabled` default to `false` | 5.rename.1 |
 | `android/opencloudApp/build.gradle` | `getGitOriginRemote()` returns "" when no origin push remote exists; set `applicationId` to `fr.volandd.nomidocloud.file`, QA resources, and `NomidocloudFile` APK name | 3.repo.4, 5.rename.1 |
 | `android/opencloudApp/src/main/AndroidManifest.xml` | Add `nomidocloud-file://hub-callback` intent-filter to `LoginActivity` while preserving `oc` and `opencloud` schemes; register unexported `NomidocloudLocalExplorerActivity` (`exported="false"`) | 6.hub.1, 9.android.1 |
+| `android/opencloudApp/src/main/icon-playstore.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
 | `android/opencloudApp/src/main/java/eu/opencloud/android/dependecyinjection/RemoteDataSourceModule.kt` | Provide `NomidocloudHubClient` in Koin DI module | 6.hub.1 |
 | `android/opencloudApp/src/main/java/eu/opencloud/android/dependecyinjection/RepositoryModule.kt` | Bind `NomidocloudHubAuthRepository`, `NomidocloudEntitlementRepository`, `NomidocloudLocalFileRepository`, `NomidocloudArchiveOperations`, `NomidocloudRemoteMountRepository`, and local file use cases | 6.hub.1, 9.android.1 |
 | `android/opencloudApp/src/main/java/eu/opencloud/android/dependecyinjection/ViewModelModule.kt` | Register `NomidocloudEntitlementViewModel` (with persistence store) and `NomidocloudLocalExplorerViewModel` in Koin DI module | 6.hub.1, 9.android.1 |
@@ -233,8 +253,19 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `android/opencloudApp/src/main/java/eu/opencloud/android/presentation/settings/SettingsFragment.kt` | Update clipboard label to `Nomidocloud File app version` | 5.rename.1 |
 | `android/opencloudApp/src/main/java/eu/opencloud/android/ui/activity/DrawerActivity.kt` | Launch `NomidocloudLocalExplorerActivity` from `R.id.nav_local_explorer` drawer item and set accessibility content description | 9.android.1 |
 | `android/opencloudApp/src/main/java/eu/opencloud/android/ui/activity/FileDisplayActivity.kt` | Refresh entitlement status and toggle `nomidocloud_entitlement_banner` visibility | 6.hub.1 |
+| `android/opencloudApp/src/main/res/drawable-anydpi/notification_icon.xml` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-hdpi/drawer_logo.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-hdpi/logo.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-hdpi/notification_icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-hdpi/splash_image.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-mdpi/notification_icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-xhdpi/notification_icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable-xxhdpi/notification_icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable/icon_background.xml` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
+| `android/opencloudApp/src/main/res/drawable/icon_foreground.xml` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
 | `android/opencloudApp/src/main/res/layout/nav_coordinator_layout.xml` | Add `nomidocloud_entitlement_banner` read-only banner container | 6.hub.1 |
 | `android/opencloudApp/src/main/res/menu/drawer_menu.xml` | Add `nav_local_explorer` (`Local Files`) navigation drawer menu item | 9.android.1 |
+| `android/opencloudApp/src/main/res/mipmap-anydpi-v26/icon.xml` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 34.brand.1 |
 | `android/opencloudApp/src/main/res/values/setup.xml` | Rebrand `app_name`, authorities, root folder, user agent; disable upstream help/privacy/recommend/feedback/rate-me links; preserve DB/OAuth IDs | 5.rename.1 |
 | `android/opencloudApp/src/main/res/values/strings.xml` | Rebrand logging summary, multi-account welcome copy, and release notes title to `Nomidocloud File`; add local file explorer and SMB/SFTP mount UI strings | 5.rename.1, 9.android.1 |
 | `desktop/CMakeLists.txt` | Set `WITH_UPDATE_NOTIFICATION` default option to `OFF` | 5.rename.1 |
@@ -251,4 +282,46 @@ Imported 2026-11-19 from the OpenCloud project. The pinned versions are recorded
 | `desktop/src/libsync/opencloudtheme.cpp` | Override `helpUrl()` to empty `QUrl{}` and `about()` with `Nomidocloud File` GPL-2.0 notice | 5.rename.1 |
 | `desktop/src/libsync/opencloudtheme.h` | Declare `helpUrl()` and `about()` overrides on `OpenCloudTheme` | 5.rename.1 |
 | `desktop/src/libsync/owncloudpropagator.cpp` | Abort `SyncFileItem::Up` jobs with `PropagateIgnoreJob` when entitlement write-lock is active while preserving `Down` downloads | 6.hub.1 |
+| `desktop/src/resources/theme/colored/1024-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/1024-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/128-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/128-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/150-opencloud-icon-ms.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/16-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/16-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/24-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/24-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/256-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/256-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/310-opencloud-icon-ms.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/32-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/32-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/44-opencloud-icon-ms.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/48-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/48-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/512-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/512-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/64-opencloud-icon-sidebar.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/colored/64-opencloud-icon.png` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/dark-systray/ocl-ui_error-flieder-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/dark-systray/ocl-ui_info-flieder-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/dark-systray/ocl-ui_logo-flieder.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/dark-systray/ocl-ui_offline-flieder-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/dark-systray/ocl-ui_pause-flieder-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/dark-systray/ocl-ui_sync-flieder-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/light-systray/ocl-ui_error-petrol-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/light-systray/ocl-ui_info-petrol-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/light-systray/ocl-ui_logo-petrol.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/light-systray/ocl-ui_offline-petrol-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/light-systray/ocl-ui_pause-petrol-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/light-systray/ocl-ui_sync-petrol-colour.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/mask-systray/ocl-ui_error-hex#000.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/mask-systray/ocl-ui_info-hex#000.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/mask-systray/ocl-ui_logo-hex#000.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/mask-systray/ocl-ui_offline-hex#000.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/mask-systray/ocl-ui_pause-hex#000.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/mask-systray/ocl-ui_sync-hex#000.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/universal/opencloud-icon-sidebar.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/universal/opencloud-icon.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
+| `desktop/src/resources/theme/universal/wizard_logo.svg` | Replace artwork with the F-13 C-1 Nomidocloud File mark | 33.brand.1 |
 | `desktop/test/CMakeLists.txt` | Register `testnomidocloudhubsso`, `testnomidocloudentitlement`, and `testnomidocloudconnectionmode` Qt test targets | 6.hub.1, 7.deploy.1 |
